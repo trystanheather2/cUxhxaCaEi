@@ -1,0 +1,22 @@
+```python
+import random
+
+rainbow_colors = ["red", "orange", "yellow", "green", "blue", "indigo", "violet"]
+selected_color = random.choice(rainbow_colors)
+print(f"The randomly selected color from the rainbow is: {selected_color}")
+
+dice_roll = random.randint(1, 6)
+print(f"The dice rolled a: {dice_roll}")
+
+random_num_list = [random.randint(1, 100) for _ in range(10)]
+print(f"Randomly generated list of numbers: {random_num_list}")
+
+random_word = "".join(random.choices("abcdefghijklmnopqrstuvwxyz", k=5))
+print(f"Randomly generated word: {random_word}")
+
+random_boolean = random.choice([True, False])
+print(f"Randomly selected boolean value: {random_boolean}")
+
+random.shuffle(rainbow_colors)
+print(f"Shuffled rainbow colors: {rainbow_colors}")
+```
